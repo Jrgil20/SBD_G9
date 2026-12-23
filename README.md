@@ -180,7 +180,12 @@ The database is designed to handle various entities such as countries, auction h
 The SQL scripts in the `.sql` directory include commands for creating tables, sequences, constraints, triggers, and functions. These scripts are organized into different files based on their functionality.
 
 ### Running the Project Locally
-To run the project locally, follow the steps mentioned in the "Setting Up the Database and Running the Project Locally" section. Make sure to configure the environment variables and install the necessary dependencies.
+1. Copy `.env.example` to `.env` and fill in your local PostgreSQL credentials (`DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`):
+   ```bash
+   cp .env.example .env
+   ```
+2. Install dependencies with `npm install` and run the SQL scripts in `.sql/` / `commands.sql` against your PostgreSQL instance.
+3. Start the server (`node app.js`).
 
 ### Contributing
 If you would like to contribute to this project, please fork the repository and submit a pull request with your changes. Make sure to follow the coding standards and include appropriate documentation for your changes.
